@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historical Documentation</title>
+
+    <link rel="stylesheet" href="css/html5reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link href="css/lightbox.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/img-comparison-slider@8/dist/styles.css" />
+</head>
+<body>
+    <a href="#main" class="skip">Skip to Main Content</a>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">Michigan Mammal Conservation</div>
+
+                <button class="menu-toggle" id="mobile-menu">
+                    ☰
+                </button>
+
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="threatened-mammals.html">Threatened Mammals</a></li>
+                    <li><a href="historical-documentation.html">Historical Documentation</a></li>
+                    <li><a href="field-guide.html">Field Guide</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <div class="inner-section">
+            <h1>Historical Documentation</h1>
+        </div>
+
+        <div class="banner">
+            <h2 class="white">
+                Prairies
+            </h2>
+        </div>
+
+        <div class="color-block-section">
+
+            <p>
+                Land-use changes over time and human activity have undoubtedly affected animal populations,
+                especially for animals that are particularly shy to humans and predators. While the effects
+                of hunting on grey wolf populations are well-documented, the effects of human activity on other vulnerable 
+                animal populations is understudied.
+            </p>
+
+            <p>
+                A significant change to Michigan's environment comes in its loss of prairie ecosystems,
+                which support many of the small mammals in our vulnerable populations. According to the
+                USDA's Natural Resources Conservation Service (NRCS), over 99% of Michigan's original prairie
+                ecosystems have been lost, greatly affecting the plant and animal populations that they support.
+            </p>
+
+            <p>
+                The Michigan Natural Features Inventory (MNFI) at MSU documents ecosystem distributions 
+                in its <em>Natural Community Distribution Maps</em> resource. Wetland-type and dry prairies
+                have seen similar distribution suppression, as observed in the MNFI's maps.
+            </p>
+
+            <p>
+                Use the slider below to compare Dry Mesic and Mesic Prairie present-day ecological distributions.
+            </p>
+
+        </div>
+
+        <div class="inner-section">
+            <img-comparison-slider class="map-slider">
+            <img slot="first" src="images/dry-prairie.jpg" alt="Michigan dry mesic prairie distribution map." />
+            <img slot="second" src="images/wet-prairie.jpg" alt="Michigan wet mesic prairie distribution map." />
+            </img-comparison-slider>
+        </div>
+
+        <p class="image-credit">
+            Maps by the Michigan Natural Features Inventory <em>Natural Community Distribution Maps</em>.
+        </p>
+
+        <div class="banner">
+            <h2 class="white">
+                Light Pollution
+            </h2>
+        </div>
+
+        <div class="color-block-section">
+
+            <p>
+                Another aspect of human activity that may affect vulnerable mammal populations
+                in Michigan is light pollution. Light pollution has increased over time, and interrupts
+                mammal behavioral patterns and access to food. This is particularly crucial for nighttime
+                hunters, such as noctural bats and voles, who rely on darkness for success.
+            </p>
+
+            <p>
+                Below, observe the difference in light pollution across the state of Michigan in 2012 and 2025.
+                Map data from the <a target="_blank" href="https://lightpollutionmap.info">Light Pollution Map</a>
+                online tool.
+            </p>
+        </div>
+
+        <div class="inner-section">
+            <img-comparison-slider class="map-slider" id="white-slider">
+            <img slot="first" src="images/lightpollutionmap_2012.png" alt="2012 Michigan light pollution heat map." />
+            <img slot="second" src="images/lightpollutionmap_2025.png" alt="2025 Michigan light pollution heat map." />
+            </img-comparison-slider>
+        </div>
+        
+        <div class="color-block-section">
+            <p>
+                Although there are countless factors at play when it comes to vulnerable animal 
+                populations, understanding how human activity plays a role is crucial. Looking at patterns,
+                and comparing past and current data, is vitally important to protecting vulnerable communities.
+                This data, while only a small part of the Michigan's complex ecosystems,
+                helps to remind us the importance of making changes in our daily lives to protect Michigan's
+                ecology for years to come.
+            </p>
+        </div>
+
+    </main>
+</body>
+
+    <script
+        defer
+        src="https://cdn.jsdelivr.net/npm/img-comparison-slider@8/dist/index.js">
+    </script>
+
+    <script>
+        const menu = document.getElementById('mobile-menu');
+        const navMenu = document.querySelector('.nav-menu');
+
+        menu.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+
+    <script src="js/lightbox-plus-jquery.js"></script>
+
+</html>
